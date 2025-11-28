@@ -1,0 +1,12 @@
+{
+  "name": "con.crm",
+  "version": "1.0.0",
+  "description": "This archive contains a full-stack admin CRM for the OohOkay / DataProtect Co. website. Components: - server/: Node + Express + SQLite backend (port 4000) - frontend/: React (Vite) admin app (port 5173)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
